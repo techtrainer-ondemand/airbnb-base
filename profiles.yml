@@ -1,0 +1,31 @@
+dbt_test:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      ######## Please replace with your Snowflake account name
+      account: BAB44221
+      
+      user: sftraining
+      ######## Please replace with your Snowflake dbt user password
+      password: Snowflake@2025!
+      
+      role: ACCOUNTADMIN
+      database: airbnb
+      warehouse: COMPUTE_WH
+      schema: dev
+      threads: 200
+    prod:
+      type: snowflake
+      ######## Please replace with your Snowflake account name
+      account: DBAB44221
+      
+      user: sftraining
+      ######## Please replace with your Snowflake dbt user password
+      password: Snowflake@2025!
+      
+      role: ACCOUNTADMIN
+      database: airbnb
+      warehouse: COMPUTE_WH
+      schema: prod
+      threads: 200
